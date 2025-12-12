@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+openai-whisper
+requests
+python-multipart
+ffmpeg-python
